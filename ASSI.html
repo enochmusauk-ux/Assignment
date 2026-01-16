@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Form</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .input-group { margin-bottom: 10px; }
+        #output { margin-top: 20px; font-weight: bold; color: blue; }
+    </style>
+</head>
+<body>
+
+    <form id="skillForm">
+        <div class="input-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="input-group">
+            <label for="age">Age:</label>
+            <input type="number" id="age" required>
+        </div>
+
+        <div class="input-group">
+            <label>Skills:</label><br>
+            <input type="checkbox" class="skill-check" value="Python"> Python
+            <input type="checkbox" class="skill-check" value="JavaScript"> JavaScript
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="output"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
