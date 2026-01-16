@@ -7,4 +7,4 @@ document.getElementById('skillForm').addEventListener('submit', function(event) 
 
     let output = `MY Name is: ${name} and i am: ${age}<br>Skills: ${skills.join(', ') || 'None'}`;
     document.getElementById('output').innerHTML = output;
-});
+});// End of script.js
